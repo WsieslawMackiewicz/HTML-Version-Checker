@@ -33,8 +33,8 @@
     />
 
     
-    <script type="module" crossorigin src="./assets/index-DZCdWcxI.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Cg_meZVN.css">
+    <script type="module" crossorigin src="./assets/index-BDjyd19E.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BNKLM_vy.css">
   </head>
   <body>
     <!-- Top Ambient Blurred Glow -->
@@ -165,6 +165,27 @@
           </span>
         </div>
         <p id="commit-range-error" class="hero__date-range-error" role="status" hidden></p>
+        <div class="hero__range-actions" role="group" aria-label="Actions for the selected date range">
+          <button type="button" class="hero__range-action" data-range-preview aria-haspopup="dialog" aria-controls="file-preview" disabled>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M2 12Q12 -4 22 12Q12 28 2 12Z" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+            <span>View rendered HTML</span>
+          </button>
+          <div class="hero__range-prompt-group">
+            <button type="button" class="hero__range-action" data-range-prompt disabled>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="8" y="8" width="13" height="13" rx="2" />
+                <path d="M16 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h1" />
+              </svg>
+              <span>Copy prompt</span>
+            </button>
+          </div>
+        </div>
+        <p class="hero__range-count" data-commit-range-count role="status"></p>
       </section>
 
       <!-- Date-Grouped Commit History -->
